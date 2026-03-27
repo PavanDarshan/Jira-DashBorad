@@ -1,0 +1,332 @@
+
+@import "primeicons/primeicons.css";
+
+*{
+    margin: 0;
+    padding: 0;
+ 
+}
+
+/* Light Mode */
+:root {
+    --background-color: white;
+    --text-color: black;
+    --button-background: #e5e0e0;
+    --button-text-color: black;
+    --table-row-background-light: #f0f0f0;
+    --table-row-text-light: #000; 
+    --table-header-background-light: #e0e0e0; 
+    --table-header-text-light: #000; 
+    --paginator-background-light: #f0f0f0;
+    --paginator-text-light: #000000;
+    --paginator-hover-light: #dcdcdc;
+    --paginator-border-light: #ddd;
+    --paginator-selected-background-light: #434344; 
+    --paginator-selected-text-light: #ffffff; 
+    --form-background-light: white;
+    --form-text-color-light: black;
+    --form-border-light: #ccc;
+    --tab-background-color-light: #ffffff;
+    --tab-text-color-light: black;
+
+  
+  }
+  
+  /* Dark Mode */
+  body.dark-mode {
+    --background-color: #121212;
+    --text-color: #ffffff;
+    --button-background: #3d3b3b;
+    --button-text-color: #ffffff;
+    --table-row-background-dark: #000000;
+    --table-row-text-dark: #fff; 
+    --table-header-background-dark: #444444; 
+    --table-header-text-dark: #fff;
+    --paginator-background-dark: #333333;
+    --paginator-text-dark: #ffffff;
+    --paginator-hover-dark: #444444;
+    --paginator-border-dark: #555;
+    --paginator-selected-background-dark: #434344; 
+    --paginator-selected-text-dark: #ffffff;
+    --form-background-dark: rgb(63 63 63);
+    --form-text-color-dark: white;
+    --form-border-dark: #6d6c6c;
+    --tab-background-color-dark: black;
+    --tab-text-color-dark: white;
+
+  }
+  
+  body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+  }
+  
+  button {
+    background-color: var(--button-background);
+    color: var(--button-text-color);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    opacity: 0.5;
+  }
+.p-datatable-tbody > tr {
+  background-color: var(--table-row-background-light);
+  color: var(--table-row-text-light);
+  transition: background-color 0.5s ease, color 0.5s ease !important;
+}
+
+
+body:not(.dark-mode) .p-datatable-tbody > tr {
+  background-color: var(--table-row-background-light);
+  color: var(--table-row-text-light);
+  
+}
+
+
+body.dark-mode .p-datatable-tbody > tr {
+  background-color: var(--table-row-background-dark);
+  color: var(--table-row-text-dark);
+ 
+}
+  
+body:not(.dark-mode) .p-datatable-thead th {
+  background-color: var(--table-header-background-light);
+  color: var(--table-header-text-light);
+  transition: background-color 0.5s ease, color 0.5s ease !important;
+}
+
+body.dark-mode .p-datatable-thead th {
+  background-color: var(--table-header-background-dark);
+  color: var(--table-header-text-dark);
+  transition: background-color 0.5s ease, color 0.5s ease !important;
+}
+
+.p-paginator {
+  background-color: var(--paginator-background-light); 
+  color: var(--paginator-text-light); 
+  border: 1px solid var(--paginator-border-light); 
+  position: fixed !important;
+  top: 84%;
+  left :0%;
+  width: 100%;
+  overflow-x: auto;
+}
+
+body.dark-mode .p-paginator {
+  background-color: var(--paginator-background-dark); 
+  color: var(--paginator-text-dark); 
+  border: 1px solid var(--paginator-border-dark); 
+}
+
+
+.p-paginator-page.p-paginator-page-selected {
+  background-color: var(--paginator-selected-background-light); 
+  color: var(--paginator-selected-text-light); 
+}
+
+
+body.dark-mode .p-paginator-page.p-paginator-page-selected {
+  background-color: var(--paginator-selected-background-dark); 
+  color: var(--paginator-selected-text-dark); 
+}
+
+
+.p-paginator .p-paginator-pages .p-paginator-page:hover {
+   background-color: var(--paginator-hover-light);
+}
+
+body.dark-mode .p-paginator .p-paginator-pages .p-paginator-page:hover {
+  background-color: var(--paginator-hover-dark);
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+  background-color: var(--paginator-hover-light);
+  color: var(--paginator-text-light);
+}
+
+body.dark-mode .p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+  background-color: var(--paginator-hover-dark);
+  color: var(--paginator-text-dark);
+}
+form {
+  background-color: var(--form-background-light) !important; 
+  color: var(--form-text-color-light) !important;
+}
+
+body.light-mode form {
+  background-color:var(--form-background-light) !important;
+  color: var(--form-text-color-light) !important;
+}
+
+body.dark-mode form {
+  background-color:  var(--form-background-dark) !important; 
+  color: var(--form-text-color-dark) !important;
+}
+.p-tablist-tab-list{
+  background-color: var(--tab-background-color-light) !important;
+  color: var(--tab-text-color-light) !important;
+}
+body.dark-mode .p-tablist-tab-list{
+  background-color: var(--tab-background-color-dark) !important;
+  color: var(--tab-text-color-dark) !important;
+}
+
+.p-tab{
+  color: var(--tab-text-color-dark) !important;
+}
+
+body.dark-mode .p-tab{
+  color: var(--tab-text-color-dark) !important;
+}
+
+
+.kanbanColumn{
+  background-color: #F3F5F8;
+  
+}
+body.dark-mode .kanbanColumn {
+  background-color: rgb(45, 42, 42);
+  color: white;
+}
+.kanbanCard {
+  background-color: #F3F5F8;
+  color: black;
+  box-shadow: 0 0 2px 2px rgb(213, 213, 213) !important;
+  font-size: 12px !important;
+
+}
+body.dark-mode .kanbanCard {
+  background-color: rgb(80, 80, 80);
+  color: white;
+  box-shadow: none !important;
+}
+.p-drawer {
+  background-color: var(  --background-color);
+  color: var(  --text-color);
+}
+body.dark-mode .p-drawer{
+  background-color: var(  --background-color);
+  color: var(  --text-color);
+}
+
+.editForm{
+  background-color: var(--form-background-light);
+  color: var(--form-text-color-light);
+  border: 1px solid rgb(0, 0, 0);
+}
+body.dark-mode .editForm {
+  background-color: var(--form-background-dark);
+  color: var(--form-text-color-dark);
+  border: 1px solid white;
+}
+.container {
+  background-color: var(--form-background-light);
+  color: var(--form-text-color-light);
+  border: none;
+}
+body.dark-mode .container {
+  background-color: var(--form-background-dark);
+  color: var(--form-text-color-dark);
+  
+}
+.p-dialog {
+  background-color: var(--form-background-light);
+  color: var(--form-text-color-light);
+}
+body.dark-mode .p-dialog  {
+  background-color: var(--form-background-dark);
+  color: var(--form-text-color-dark);
+  border: 1px solid white;
+}
+body.dark-mode .formCreate{
+  /* border: 1px solid rgb(112, 112, 117); */
+  background-color: rgb(49, 46, 46) !important;
+}
+/* th.p-datatable-column-sorted{
+  background-color: rgb(255, 255, 255) !important;
+  color: white;
+} */
+.p-editor .p-editor-content .ql-editor, :host::ng-deep.p-editor .p-editor-toolbar.ql-snow  {
+  background-color:  rgb(255, 255, 255) !important;
+
+}
+
+
+
+body.dark-mode  .p-editor .p-editor-content .ql-editor, body.dark-mode .p-editor .p-editor-toolbar.ql-snow  {
+  background-color:  rgb(97, 95, 95) !important;
+
+}  
+.commentDetails{
+  background-color: white;
+  color: black;
+ 
+}
+body.dark-mode .commentDetails{
+  background-color:  rgb(97, 95, 95);
+  color:  var(--form-background-light);
+}
+
+.p-select, input, textarea{
+  background-color: white;
+}
+body.dark-mode .p-select, body.dark-mode  input, body.dark-mode textarea{
+  background-color: rgb(65, 65, 65);
+  color: white !important;
+}
+.p-overlayPanel {
+  background-color: white !important;
+}
+body.dark-mode .p-popover-content{
+  background-color: rgb(63 63 63) !important;
+  color: white !important;
+}
+
+.notificationDetails{
+  box-shadow: 0 0 2px 2px rgb(211, 208, 208);
+}
+body.dark-mode .notificationDetails{
+  box-shadow: 0 0 2px 2px rgb(112, 111, 111) !important;
+}
+.p-selectbutton .p-togglebutton:first-child .p-togglebutton {
+  background-color: rgb(218, 217, 217) !important;
+
+}
+.p-selectbutton .p-togglebutton:last-child .p-togglebutton {
+  background-color: rgb(218, 217, 217) !important;
+}
+.p-togglebutton.p-togglebutton-checked::before {
+  background-color: rgb(255, 255, 255);
+}
+body.dark-mode .p-selectbutton .p-togglebutton:first-child .p-togglebutton {
+  background-color: rgb(218, 217, 217) !important;
+
+}
+
+body.dark-mode .p-selectbutton .p-togglebutton:last-child .p-togglebutton {
+  background-color: rgb(218, 217, 217) !important;
+}
+
+body.dark-mode .p-togglebutton.p-togglebutton-checked::before {
+  background-color: rgb(255, 255, 255);
+}
+
+.containerView{
+  background-color: white;
+  color: black;
+
+}
+.detailsView div{ 
+  box-shadow: 0 0 2px 2px whitesmoke ;
+}
+body.dark-mode  .containerView{
+  background-color: rgb(59, 57, 57);
+  color: rgb(255, 255, 255);
+}
+body.dark-mode .detailsView div{ 
+  box-shadow: 0 0 2px 2px rgb(72, 72, 72) !important ;
+}
